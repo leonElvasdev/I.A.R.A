@@ -1,0 +1,71 @@
+/**
+ * CUSTOM CSS ESCAPE HATCH — apenas keyframes e texturas que o Tailwind não define.
+ */
+
+@keyframes iara-rise {
+	from {
+		opacity: 0;
+		transform: translateY(18px);
+	}
+
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@keyframes iara-scan {
+	from {
+		transform: translateY(-100%);
+	}
+
+	to {
+		transform: translateY(400%);
+	}
+}
+
+@keyframes iara-pulse-ring {
+	0% {
+		transform: scale(0.85);
+		opacity: 0.9;
+	}
+
+	100% {
+		transform: scale(2.4);
+		opacity: 0;
+	}
+}
+
+.iara-rise {
+	opacity: 0;
+	animation: iara-rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.iara-scan {
+	animation: iara-scan 5.5s linear infinite;
+}
+
+.iara-pulse-ring {
+	animation: iara-pulse-ring 2.6s ease-out infinite;
+}
+
+.iara-grain {
+	background-image: radial-gradient(#ffffff0a 1px, transparent 1px);
+	background-size: 3px 3px;
+}
+
+.iara-topo {
+	background-image:
+		repeating-linear-gradient(0deg, #ffffff08 0 1px, transparent 1px 64px),
+		repeating-linear-gradient(90deg, #ffffff08 0 1px, transparent 1px 64px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.iara-rise,
+	.iara-scan,
+	.iara-pulse-ring {
+		animation: none;
+		opacity: 1;
+		transform: none;
+	}
+}
