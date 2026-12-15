@@ -1,0 +1,39 @@
+{
+  "name": "i.a.r.a",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leonElvasdev/I.A.R.A.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/leonElvasdev/I.A.R.A/issues"
+  },
+  "homepage": "https://github.com/leonElvasdev/I.A.R.A#readme",
+  "dependencies": {
+    "lucide-react": "^0.542.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.12",
+    "@types/node": "^24.3.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.2.1",
+    "tailwindcss": "^4.1.12",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.5"
+  }
+}
