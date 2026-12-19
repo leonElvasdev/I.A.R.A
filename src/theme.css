@@ -1,0 +1,53 @@
+/**
+ * ⚠️ THEME CONFIGURATION — Tailwind v4
+ * I.A.R.A. — direção visual: naturalista escura, floresta + telemetria.
+ */
+@theme {
+	/* Base escura */
+	--color-canopy: #080f0b;
+	--color-bark: #101b14;
+	--color-moss: #18251b;
+	--color-fern: #243629;
+
+	/* Texto */
+	--color-bone: #f0efe6;
+	--color-mist: #a2ada1;
+
+	/* Acentos */
+	--color-lime: #c6e63f;
+	--color-lime-deep: #93b42a;
+	--color-clay: #d7a35a;
+	--color-rust: #ca6346;
+	--color-water: #6fb7bd;
+
+	/* Semânticos */
+	--color-primary: #c6e63f;
+	--color-primary-foreground: #080f0b;
+
+	--color-secondary: #243629;
+	--color-secondary-foreground: #f0efe6;
+
+	--color-destructive: #ca6346;
+	--color-destructive-foreground: #f0efe6;
+
+	--color-muted: #18251b;
+	--color-muted-foreground: #a2ada1;
+
+	--color-accent: #d7a35a;
+	--color-accent-foreground: #080f0b;
+
+	--color-border: #26372b;
+	--color-input: #26372b;
+	--color-ring: #c6e63f;
+
+	/* Tipografia */
+	--font-display: 'Fraunces', Georgia, serif;
+	--font-sans: 'Archivo', system-ui, sans-serif;
+	--font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+	/* Radius */
+	--radius-sm: 0.25rem;
+	--radius-md: 0.5rem;
+	--radius-lg: 0.875rem;
+	--radius-xl: 1.25rem;
+}
